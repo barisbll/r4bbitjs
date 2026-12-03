@@ -10,7 +10,7 @@ importers:
     dependencies:
       amqp-connection-manager:
         specifier: ^5.0.0
-        version: 5.0.1(amqplib@2.4.2)
+        version: 5.0.1(amqplib@2.4.3)
       axios:
         specifier: ^1.2.1
         version: 1.21.1(debug@4.4.3(supports-color@5.5.0))(supports-color@5.5.0)
@@ -74,7 +74,7 @@ importers:
         version: 8.74.0(eslint@10.16.0(supports-color@5.5.0))(supports-color@5.5.0)(typescript@6.0.3)
       amqplib:
         specifier: ^2.0.1
-        version: 2.4.2
+        version: 2.4.3
       eslint:
         specifier: ^10.0.0
         version: 10.16.0(supports-color@5.5.0)
@@ -113,7 +113,7 @@ importers:
     dependencies:
       r4bbit:
         specifier: ^1.0.4
-        version: 1.0.6(amqplib@2.4.2)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
+        version: 1.0.6(amqplib@2.4.3)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
       ts-node:
         specifier: ^10.9.1
         version: 10.9.2(@types/node@26.6.11)(typescript@6.0.3)
@@ -125,7 +125,7 @@ importers:
     dependencies:
       r4bbit:
         specifier: ^1.0.2
-        version: 1.0.6(amqplib@2.4.2)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
+        version: 1.0.6(amqplib@2.4.3)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
       ts-node:
         specifier: ^10.9.1
         version: 10.9.2(@types/node@26.6.11)(typescript@6.0.3)
@@ -137,7 +137,7 @@ importers:
     dependencies:
       r4bbit:
         specifier: ^1.0.2
-        version: 1.0.6(amqplib@2.4.2)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
+        version: 1.0.6(amqplib@2.4.3)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
       ts-node:
         specifier: ^10.9.1
         version: 10.9.2(@types/node@26.6.11)(typescript@6.0.3)
@@ -152,7 +152,7 @@ importers:
     dependencies:
       r4bbit:
         specifier: ^1.0.2
-        version: 1.0.6(amqplib@2.4.2)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
+        version: 1.0.6(amqplib@2.4.3)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
       ts-node:
         specifier: ^10.9.1
         version: 10.9.2(@types/node@26.6.11)(typescript@6.0.3)
@@ -164,7 +164,7 @@ importers:
     dependencies:
       r4bbit:
         specifier: ^1.0.2
-        version: 1.0.6(amqplib@2.4.2)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
+        version: 1.0.6(amqplib@2.4.3)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
       ts-node:
         specifier: ^10.9.1
         version: 10.9.2(@types/node@26.6.11)(typescript@6.0.3)
@@ -176,7 +176,7 @@ importers:
     dependencies:
       r4bbit:
         specifier: ^1.0.2
-        version: 1.0.6(amqplib@2.4.2)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
+        version: 1.0.6(amqplib@2.4.3)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
       ts-node:
         specifier: ^10.9.1
         version: 10.9.2(@types/node@26.6.11)(typescript@6.0.3)
@@ -188,7 +188,7 @@ importers:
     dependencies:
       r4bbit:
         specifier: ^1.0.2
-        version: 1.0.6(amqplib@2.4.2)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
+        version: 1.0.6(amqplib@2.4.3)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
       ts-node:
         specifier: ^10.9.1
         version: 10.9.2(@types/node@26.6.11)(typescript@6.0.3)
@@ -1705,8 +1705,8 @@ packages:
     peerDependencies:
       amqplib: '*'
 
-  amqplib@2.4.2:
-    resolution: {integrity: sha512-FjhULAQ7jwjs8bi1eAwSyUfiY0tbyi8vsh4iRiHblxj2+QETfJcVobTQ1u919ARPq0TAxSR06m2gO0yp/ccgdw==}
+  amqplib@2.4.3:
+    resolution: {integrity: sha512-WWdpwphKYa2UxVYXqN1QjBdgs5j7pcGPmmLqz+wcvyRdp7bsM+SWP17wMFvYepziVseGLutYsvlV7tnjg/9W0Q==}
     engines: {node: '>=18'}
 
   ansi-escapes@4.3.2:
@@ -4661,7 +4661,7 @@ snapshots:
 
   '@types/amqplib@2.2.1':
     dependencies:
-      amqplib: 2.4.2
+      amqplib: 2.4.3
 
   '@types/babel__core@7.20.5':
     dependencies:
@@ -4930,19 +4930,19 @@ snapshots:
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
 
-  amqp-connection-manager@4.1.15(amqplib@2.4.2):
+  amqp-connection-manager@4.1.15(amqplib@2.4.3):
     dependencies:
-      amqplib: 2.4.2
+      amqplib: 2.4.3
       promise-breaker: 6.0.0
 
-  amqp-connection-manager@5.0.1(amqplib@2.4.2):
+  amqp-connection-manager@5.0.1(amqplib@2.4.3):
     dependencies:
       '@types/chai-as-promised': 8.0.2
-      amqplib: 2.4.2
+      amqplib: 2.4.3
       promise-breaker: 7.0.0
       typed-emitter: 2.1.0
 
-  amqplib@2.4.2: {}
+  amqplib@2.4.3: {}
 
   ansi-escapes@4.3.2:
     dependencies:
@@ -6526,9 +6526,9 @@ snapshots:
 
   quick-format-unescaped@4.0.4: {}
 
-  r4bbit@1.0.6(amqplib@2.4.2)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1):
+  r4bbit@1.0.6(amqplib@2.4.3)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1):
     dependencies:
-      amqp-connection-manager: 4.1.15(amqplib@2.4.2)
+      amqp-connection-manager: 4.1.15(amqplib@2.4.3)
       chalk: 4.1.2
       colors: 1.4.0
       eslint-plugin-prettier: 4.2.5(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.1)
